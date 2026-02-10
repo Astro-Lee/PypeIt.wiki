@@ -19,7 +19,7 @@ pypeit_sensfunc Science/spec1d_ljg2m401-yf01-20260206-0187-e00-Feige34_YFOSC_202
 ```
 
 ```bash
-pypeit_flux_calib Science/flux_cal
+pypeit_flux_calib flux_cal
 ```
 
 ```bash
