@@ -31,3 +31,17 @@ flux read
     spec1d_ljg2m401-yf01-20260206-0220-e00-2026cex_YFOSC_20260206T185849.146.fits | 
 flux end 
 ```
+
+```python
+from pypeit import specobjs
+import pandas as pd
+
+sobjs = specobjs.SpecObjs.from_fitsfile('spec1d_xxx.fits')
+
+spec = sobjs[0]
+
+wave = spec.OPT_WAVE
+flux = spec.OPT_FLAM
+
+pd.DataFrame({'wave': wave, 'flux': flux*1e-17}).to_csv('spec1d_xxx.csv', index=False)
+```
