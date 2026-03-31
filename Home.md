@@ -1,5 +1,5 @@
 ```bash
-pypeit_obslog ljt_yfosc -r .
+pypeit_obslog ljt_yfosc -r . > log.txt
 ```
 
 ```bash
